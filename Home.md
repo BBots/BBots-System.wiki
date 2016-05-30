@@ -1,11 +1,23 @@
 Welcome to the BBots-System wiki!
 
-* Start up
+#  Start up
 
-1. Requirements
-1.1  Hardware
-1.2  Software
+1 Requirements
 
-2. Programming MCU´s
+- Hardware:
+    + Atmel-Ice debugger
+    + BBots_System PCB
 
-3. First Steps
+- Software:
+    + Atmel Studio
+    + Ardunio IDE
+
+- Firmware Resources:
+    + Atmega16U2 Firmware
+    + Atmega328p Bootloader
+
+2 Programming MCU´s
+    + Programming Atmega16U2 Firmware
+    + Programming Atmega328p Bootloader
+
+3 First Steps
